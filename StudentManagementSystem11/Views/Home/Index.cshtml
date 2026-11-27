@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}s
+
+<div class="p-5 mb-4 bg-light rounded-3 border shadow-sm">
+    <div class="container-fluid py-3">
+        <h1 class="display-5 fw-bold text-primary">Student Management System</h1>
+        <p class="col-md-8 fs-5 text-muted">
+            Manage student records, enrollment details, courses, and contact information easily from one place.
+        </p>
+        <a asp-controller="Students" asp-action="Index" class="btn btn-primary btn-lg me-2">View All Students</a>
+        <a asp-controller="Students" asp-action="Create" class="btn btn-success btn-lg">+ Add New Student</a>
+        <a asp-controller="Home" asp-action="Privacy" class="btn btn-outline-secondary btn-lg ms-2">Privacy & Info</a>
+    </div>
+</div>
+
+<div class="row align-items-md-stretch">
+    <div class="col-md-4 mb-3">
+        <div class="h-100 p-4 text-white bg-dark rounded-3 shadow-sm">
+            <h4>Student Directory</h4>
+            <p>View complete list of enrolled students with roll numbers, courses, and contact details.</p>
+            <a asp-controller="Students" asp-action="Index" class="btn btn-outline-light btn-sm">Open Directory</a>
+            <a asp-controller="Students" asp-action="Create" class="btn btn-light btn-sm ms-1">+ Add</a>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="h-100 p-4 bg-white border rounded-3 shadow-sm">
+            <h4>New Registration</h4>
+            <p>Register a new student into the database with validation for roll number and email.</p>
+            <a asp-controller="Students" asp-action="Create" class="btn btn-primary btn-sm">Register Now</a>
+            <a asp-controller="Students" asp-action="Index" class="btn btn-secondary btn-sm ms-1">All Students</a>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="h-100 p-4 bg-white border rounded-3 shadow-sm">
+            <h4>Quick Search</h4>
+            <p>Instantly search and filter student records by Name, Roll Number, or Course.</p>
+            <a asp-controller="Students" asp-action="Index" class="btn btn-success btn-sm">Search Records</a>
+            <a asp-controller="Students" asp-action="Create" class="btn btn-dark btn-sm ms-1">New Entry</a>
+        </div>
+    </div>
+</div>
